@@ -1,0 +1,29 @@
+name: Jinkra-VPN
+main: me.egg82.antivpn.BukkitBootstrap
+version: ${project.version}
+author: Jinkra
+contributors: [egg82]
+api-version: 1.13
+description: "Jinkra VPN - VPN 检测与管理插件（基于 egg82 的 AntiVPN 6.4.13）"
+softdepend: [PlaceholderAPI, Vault, LuckPerms]
+
+permissions:
+  jinkra.admin:
+    description: "完全管理权限"
+    default: op
+    children:
+      jinkra.check: true
+      jinkra.whitelist.manage: true
+      jinkra.stats: true
+  jinkra.whitelist.manage:
+    description: "管理白名单"
+    default: op
+  jinkra.check:
+    description: "检查玩家 VPN 状态"
+    default: op
+  jinkra.stats:
+    description: "查看统计，并接收拦截通知"
+    default: op
+  jinkra.bypass:
+    description: "绕过 VPN 检查"
+    default: false
